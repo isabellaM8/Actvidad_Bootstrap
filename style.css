@@ -1,0 +1,90 @@
+.borderlinea{
+    border: 2px solid red;
+    background-color: lightcoral;
+}
+.borderlinea2{
+    border: 2px solid blue;
+    background-color: lightcoral;
+    color: azure;
+}
+.yewoll{
+    background-color: yellow;
+}
+.blue{
+    background-color: blue;
+    color: white;
+}
+.orange{
+    background-color: orange;
+    color: white;
+}
+.border01{
+    border-radius: 8px
+}
+.tamaño{
+    height: 100px;
+}
+.img{
+    background-image: url;
+}
+.img01{
+    color: white;
+    border-radius: 6px;
+    padding: 15px;
+    height: 100px;
+    background-position: center;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    background: fixed;
+    position: relative;
+    overflow: hidden;
+}
+.tama{
+    height: 100px;
+}
+.img01-content{
+     position: relative;
+    z-index: 2;
+}
+.h3{
+    font-weight: bold;
+    color: 004d4d;
+}
+.container img{
+    margin-bottom: 10px;
+}
+.text-teal {
+  color: #008080;
+}
+
+.bg-teal {
+  background-color: #008080;
+}
+
+.bg-orange {
+  background-color: #ff7f32;
+}
+
+.bg-purple {
+  background-color: #6a1b9a;
+}
+
+.card button {
+  font-weight: bold;
+  border-radius: 10px;
+}
+.card {
+  background-color: #ffffff;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.card h6 {
+  margin-top: 10px;
+}
+
+   
